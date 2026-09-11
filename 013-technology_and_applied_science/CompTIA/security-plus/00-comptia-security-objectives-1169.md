@@ -1,3 +1,7 @@
+---
+date created: Monday, October 28th 2024, 12:21:58 am
+date modified: Saturday, September 5th 2026, 1:28:14 pm
+---
 # CompTIA Security+ SY0-701 V7 Objectives
 
 ## 1.0 General Security Concepts 12%

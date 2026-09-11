@@ -1,3 +1,8 @@
+---
+tags: [UserDir, include]
+date created: Thursday, February 12th 2026, 12:03:42 am
+date modified: Friday, September 4th 2026, 8:11:58 am
+---
 - labex.io
     - any time on new day to extend streak
     - **Red Hat Enterprise Linux** - 32 skills 4 courses
@@ -7802,8 +7807,7 @@ system_u:object_r:httpd_sys_content_t:s0 /custom/index.html
                         - ```
 UserDir disabled
 
-``````
-#UserDir public_html
+`````` public_html
 ``````
 (#5c6370)
 ```^^^ ^^^
@@ -18469,8 +18473,7 @@ Total directories in PATH: 6
                             - This command creates a new directory. If you get an error saying the directory already exists, that's okay - it means you can use the existing one.
                         2. Now, let's create a C file in this directory:
                             - ```
-cat > Documents/test.c << EOF
-#include <stdio.h>
+cat > Documents/test.c << EOF <stdio.h>
 
 int main()
 {
@@ -32854,8 +32857,7 @@ gcc program_structure.c -o program_structure
                     - Create a new file called `hello.c` using the touch editor:
                     - `touch hello.c` 
                     - Now, type the following code into the editor:
-                    - ```
-#include <stdio.h>
+                    - ``` <stdio.h>
 
 int main() {
     printf("Hello, World\n");

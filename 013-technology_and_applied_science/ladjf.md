@@ -1,3 +1,7 @@
+---
+date created: Sunday, February 8th 2026, 11:00:12 pm
+date modified: Friday, September 4th 2026, 8:12:16 am
+---
 - **Networking Types, Topologies, and Appliances**
     - What is a network?→Two or more connected computer systems.
     - 

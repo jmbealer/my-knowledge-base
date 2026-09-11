@@ -1,12 +1,9 @@
----
-date created: Saturday, June 27th 2026, 6:50:07 pm
-date modified: Friday, September 11th 2026, 12:59:12 pm
----
 # Network+ Labs
 
 ## 1.0 Explaining Network Topologies
 
-- 1.1 Networking Overview
+### 1.1 Networking Overview
+
 - 1.1.7 Lab: Create Network Topologies
 
 Explanation - Complete this lab as follows:
@@ -22,7 +19,7 @@ Explanation - Complete this lab as follows:
   - Select Mktg_Switch and select an open port.
   - Repeat the process for Mktg2-Mktg5.
 
-- 1.3 SOHO Networks
+### 1.3 SOHO Networks
 
 - 1.3.8 Lab: Explore a Single Location in a Lab
 
@@ -149,7 +146,8 @@ Explanation Complete this lab as follows:
   - In the terminal window type ping 192.168.1.1.
   - Press Enter.
 
-- 1.4 Troubleshooting Methodology
+### 1.4 Troubleshooting Methodology
+
 - 1.4.10 Lab: Troubleshooting Methodology Explanation Complete this lab as
   follows:
 
@@ -200,160 +198,163 @@ Explanation Complete this lab as follows:
 
 ## 2.0 Supporting Cabling and Physical Installations
 
-- 2.1 Ethernet
-  - 2.1.8 Lab: Reconnect to an Ethernet Network Task Summary Required Actions
-    - Install the 1000BaseTX PCIe network adapter
-    - Connect the computer to the network using Cat5e cable
-    - Verify that Office2 can communicate with the local network and the
+### 2.1 Ethernet
+
+- 2.1.8 Lab: Reconnect to an Ethernet Network Task Summary Required Actions
+  - Install the 1000BaseTX PCIe network adapter
+  - Connect the computer to the network using Cat5e cable
+  - Verify that Office2 can communicate with the local network and the
       internet Explanation Complete this lab as follows:
 
-    - Add the 1000Base TX adapter to the Office 2 computer.
-      - Above the computer, select Motherboard to switch to the motherboard view
+  - Add the 1000Base TX adapter to the Office 2 computer.
+    - Above the computer, select Motherboard to switch to the motherboard view
         of the computer.
-      - Under Shelf, expand Network Adapters. Identify the network adapter that
+    - Under Shelf, expand Network Adapters. Identify the network adapter that
         has the fastest Ethernet speed.
-      - Under Shelf, drag the Network adapter, Ethernet 1000BaseTX, PCIe network
+    - Under Shelf, drag the Network adapter, Ethernet 1000BaseTX, PCIe network
         adapter to a free PCIe slot on the computer.
-    - Connect the computer to the network.
-      - Above the computer, select Back to switch to the back view of the
+  - Connect the computer to the network.
+    - Above the computer, select Back to switch to the back view of the
         computer.
-      - Drag the RJ45 Shielded Connector from the motherboard's NIC to the port
+    - Drag the RJ45 Shielded Connector from the motherboard's NIC to the port
         of the 1000BaseTX network adapter.
-    - Verify the connection to the local network and the internet.
-      - Above the computer, select Front to switch to the front view of the
+  - Verify the connection to the local network and the internet.
+    - Above the computer, select Front to switch to the front view of the
         computer.
-      - Select the power button on the computer case. Wait for the operating
+    - Select the power button on the computer case. Wait for the operating
         system to start.
-      - Right-click Start and then select Settings.
-      - Select Network & Internet. The diagram should indicate an active
+    - Right-click Start and then select Settings.
+    - Select Network & Internet. The diagram should indicate an active
         connection.
 
-- 2.2 Copper Cables and Connectors
-  - 2.2.7 Lab: Connect to an Ethernet Network Task Summary Required Actions
-    - Connect the Ethernet cable connected to computer
-    - Connect the Ethernet cable to the wall outlet Explanation Complete this
+### 2.2 Copper Cables and Connectors
+
+- 2.2.7 Lab: Connect to an Ethernet Network Task Summary Required Actions
+  - Connect the Ethernet cable connected to computer
+  - Connect the Ethernet cable to the wall outlet Explanation Complete this
       lab as follows:
 
-    - Access the back view of the computer in Office 1.
-      - Under Office 1, select Hardware.
-      - Above the computer, select Back to switch to the back view of the
+  - Access the back view of the computer in Office 1.
+    - Under Office 1, select Hardware.
+    - Above the computer, select Back to switch to the back view of the
         computer.
-    - Connect the RJ45 cable to the computer and the wall plate.
-      - Under Shelf, expand Cables.
-      - Select the Cat6a Cable, RJ45 cable.
-      - From the Selected Component window:
-        - Drag an RJ45 Shielded Connector to the Ethernet port on the computer.
-        - Drag the other RJ45 Shielded Connector to the Ethernet port on the
+  - Connect the RJ45 cable to the computer and the wall plate.
+    - Under Shelf, expand Cables.
+    - Select the Cat6a Cable, RJ45 cable.
+    - From the Selected Component window:
+      - Drag an RJ45 Shielded Connector to the Ethernet port on the computer.
+      - Drag the other RJ45 Shielded Connector to the Ethernet port on the
           wall outlet.
-    - Test the connection to the internet.
-      - On the computer monitor, select Click to view Windows 11 to view the
+  - Test the connection to the internet.
+    - On the computer monitor, select Click to view Windows 11 to view the
         running operating system.
-      - Right-click Start and then select Settings.
-      - Select Network & internet
-      - The diagram should indicate an active connection.
+    - Right-click Start and then select Settings.
+    - Select Network & internet
+    - The diagram should indicate an active connection.
 
-  - 2.2.8 Lab: Connect a Cable Modem Task Summary Required Actions
-    - Connect the cable modem to the internet using the RG-6 cable
-    - Connect the computer to the cable modem using the Ethernet cable Plug in
+- 2.2.8 Lab: Connect a Cable Modem Task Summary Required Actions
+  - Connect the cable modem to the internet using the RG-6 cable
+  - Connect the computer to the cable modem using the Ethernet cable Plug in
       the cable modem Confirm that the computer is properly connected to the
       internet Explanation Complete this lab as follows:
 
-    - Add the cable modem to the workspace.
-      - Under Shelf, expand Routers.
-      - Drag the Cable Modem/Router from the shelf to the workspace.
-      - Select Back to switch to the back view of the cable modem.
-    - Connect the modem to the WAN connection.
-      - Under Shelf, expand the Cables category.
-      - Select the Coaxial Cable, RG-6 cable.
-      - From the Selected Component pane:
-        - Drag a Coaxial Type F connector to the applicable port on the cable
+  - Add the cable modem to the workspace.
+    - Under Shelf, expand Routers.
+    - Drag the Cable Modem/Router from the shelf to the workspace.
+    - Select Back to switch to the back view of the cable modem.
+  - Connect the modem to the WAN connection.
+    - Under Shelf, expand the Cables category.
+    - Select the Coaxial Cable, RG-6 cable.
+    - From the Selected Component pane:
+      - Drag a Coaxial Type F connector to the applicable port on the cable
           modem.
-        - Drag the other Coaxial Type F connector to the applicable port on the
+      - Drag the other Coaxial Type F connector to the applicable port on the
           wall plate.
-    - Connect the computer to the cable modem.
-      - Over the computer, select Back to switch to the back view of the
+  - Connect the computer to the cable modem.
+    - Over the computer, select Back to switch to the back view of the
         computer.
-      - Under Shelf, select the Cat6a Cable, RJ45 cable.
-      - From the Selected Component pane:
-        - Drag an RJ45 Shielded Connector to the Ethernet port on the cable
+    - Under Shelf, select the Cat6a Cable, RJ45 cable.
+    - From the Selected Component pane:
+      - Drag an RJ45 Shielded Connector to the Ethernet port on the cable
           modem.
-        - Drag the other RJ45 Shielded Connector to the Ethernet port on the
+      - Drag the other RJ45 Shielded Connector to the Ethernet port on the
           computer (not the Ethernet card in the slot).
-    - Provide power to the modem.
-      - Under Shelf, select the Power Adapter, AC to DC.
-      - From the Selected Component pane:
-        - Drag the DC Power Connector to the port on the cable modem.
-        - Drag the AC Power Adapter end to the power outlet.
-    - Verify that the computer is connected to the internet.
-      - On the monitor, select Click to view Windows 11.
-      - From the notification area, right-click the Network icon and select
+  - Provide power to the modem.
+    - Under Shelf, select the Power Adapter, AC to DC.
+    - From the Selected Component pane:
+      - Drag the DC Power Connector to the port on the cable modem.
+      - Drag the AC Power Adapter end to the power outlet.
+  - Verify that the computer is connected to the internet.
+    - On the monitor, select Click to view Windows 11.
+    - From the notification area, right-click the Network icon and select
         Network and Internet settings.
-      - The diagram should indicate an active connection.
+    - The diagram should indicate an active connection.
 
-- 2.3 Wiring Implementation
-  - 2.3.6 Lab: Explore Multiple Locations in a Lab
+### 2.3 Wiring Implementation
+
+- 2.3.6 Lab: Explore Multiple Locations in a Lab
 
     Task Summary Required Actions
-    - Install the PCIe network adapter.Hide Details
-    - Ensure the computer is unplugged if any internal components are modified
+  - Install the PCIe network adapter.Hide Details
+  - Ensure the computer is unplugged if any internal components are modified
       or added.
-    - Installed PCIe 1x network card.
-    - Connect the networking cable between the wall plate and the computer.Hide
+  - Installed PCIe 1x network card.
+  - Connect the networking cable between the wall plate and the computer.Hide
       Details
-    - Connect the Ethernet cable to the wall plate.
-    - On the computer, connect the cable to the built-in network adapter on the
+  - Connect the Ethernet cable to the wall plate.
+  - On the computer, connect the cable to the built-in network adapter on the
       motherboard or one of the recently installed network adapters in the
       expansion slots.
-    - Turn the computer on after installing the network adapters.
-    - In the Networking Closet, remove the power cable from the wall plate.
+  - Turn the computer on after installing the network adapters.
+  - In the Networking Closet, remove the power cable from the wall plate.
       Explanation Complete this lab as follows:
 
-    - For safety, power off the Office 2 computer and unplug the computer from
+  - For safety, power off the Office 2 computer and unplug the computer from
       the power source before working with internal components.
-      - Under Office 2, select Hardware to view the hardware for this office.
-      - On the computer, select the power button to turn the computer off.
-      - Select Back to switch to the back view of the computer.
-      - Unplug the AC power cable.
-    - Install the PCIe network adapter in the Office 2 computer's free PCIe (x1)
+    - Under Office 2, select Hardware to view the hardware for this office.
+    - On the computer, select the power button to turn the computer off.
+    - Select Back to switch to the back view of the computer.
+    - Unplug the AC power cable.
+  - Install the PCIe network adapter in the Office 2 computer's free PCIe (x1)
       slot.
-      - Above the computer, select Motherboard to switch to the motherboard view
+    - Above the computer, select Motherboard to switch to the motherboard view
         of the computer.
-      - Under Shelf, expand Network Adapters.
-      - Drag the PCIe Network Adapter to the applicable free PCIe (x1) slot on
+    - Under Shelf, expand Network Adapters.
+    - Drag the PCIe Network Adapter to the applicable free PCIe (x1) slot on
         the motherboard.
-      - Select Back to switch to the back view of the computer.
-      - Reconnect the AC power cable.
-    - Connect an Ethernet cable to the network card in the computer and to the
+    - Select Back to switch to the back view of the computer.
+    - Reconnect the AC power cable.
+  - Connect an Ethernet cable to the network card in the computer and to the
       wall plate.
-      - Ensure you are using the Back view of the Office 2 computer.
-      - Under Shelf, expand Cables.
-      - Select the Networking Cable.
-      - From the Selected Component pane:
-        - Drag an RJ45 Connector to the built-in port or the port on the PCIe
+    - Ensure you are using the Back view of the Office 2 computer.
+    - Under Shelf, expand Cables.
+    - Select the Networking Cable.
+    - From the Selected Component pane:
+      - Drag an RJ45 Connector to the built-in port or the port on the PCIe
           network card.
-        - Drag the unconnected RJ45 Connector to the network port on the wall
+      - Drag the unconnected RJ45 Connector to the network port on the wall
           plate (the left port).
-    - Turn the computer on and test for network and internet connectivity.
-      - Above the computer, select Front.
-      - Select the power button on the computer.
-      - The computer startup process begins and you are automatically logged
+  - Turn the computer on and test for network and internet connectivity.
+    - Above the computer, select Front.
+    - Select the power button on the computer.
+    - The computer startup process begins and you are automatically logged
         into Windows.
-      - Right-click Start and select Settings to open the Microsoft Settings
+    - Right-click Start and select Settings to open the Microsoft Settings
         app.
-      - Select Network & Internet.
-      - Notice that in the Status pane, the image shown indicates a connection
+    - Select Network & Internet.
+    - Notice that in the Status pane, the image shown indicates a connection
         to the network.
-    - Test to see if the uninterruptable power supply is functioning properly in
+  - Test to see if the uninterruptable power supply is functioning properly in
       the networking closet.
-      - From the top left navigation tabs, select Floor 1.
-      - Under Networking Closet, select Hardware.
-      - From the wall outlets, unplug the AC power connectors (Male) by dragging
+    - From the top left navigation tabs, select Floor 1.
+    - Under Networking Closet, select Hardware.
+    - From the wall outlets, unplug the AC power connectors (Male) by dragging
         them to the side.
-      - Notice that the power and activity lights on the rack-mounted networking
+    - Notice that the power and activity lights on the rack-mounted networking
         devices are still flickering (zoom in if necessary). Also notice that
         the monitors are still on.
 
-  - 2.3.7 Lab: Connect Network Devices
+- 2.3.7 Lab: Connect Network Devices
 
 Task Summary Required Actions
 
@@ -476,7 +477,7 @@ Task Summary Required Actions
 
 Explanation While completing this lab, use the following port information.
 
-Patch Panel Port	Cisco Switch Port Exec 1	Port 1 Supp	Port 6 Lobby	Port 8
+Patch Panel Port Cisco Switch Port Exec 1 Port 1 Supp Port 6 Lobby Port 8
 
 Complete this lab as follows:
 
@@ -491,8 +492,9 @@ Complete this lab as follows:
     - 28 port switch
 - Repeat steps 1b-1c for the Supp and Lobby ports.
 
-- 2.4 Fiber Optic Cables and Connectors
-  - 2.4.8 Lab: Connect Fiber Optic Cables
+### 2.4 Fiber Optic Cables and Connectors
+
+- 2.4.8 Lab: Connect Fiber Optic Cables
 
 - Connect the LC connector to the SFP module on the switch
 - Connect the ST A connector to the Tx port on the computer
@@ -546,49 +548,68 @@ Complete this lab as follows:
   - Select Network & Internet.
   - Verify that Ethernet 3 is connected to CorpNet.local.
 
-- 2.6 Cable Troubleshooting
-  - 2.6.10 Lab: Explore Physical Connectivity 1
-  - 2.6.11 Lab: Explore Physical Connectivity 2
-  - 2.6.12 Lab: Troubleshoot Physical Connectivity 1
-  - 2.6.13 Lab: Troubleshoot Physical Connectivity 2
-  - 2.6.14 Lab: Troubleshoot Physical Connectivity 3
-  - 2.6.15 Lab: Troubleshoot Physical Connectivity 4
+### 2.6 Cable Troubleshooting
+
+- 2.6.10 Lab: Explore Physical Connectivity 1
+- 2.6.11 Lab: Explore Physical Connectivity 2
+- 2.6.12 Lab: Troubleshoot Physical Connectivity 1
+- 2.6.13 Lab: Troubleshoot Physical Connectivity 2
+- 2.6.14 Lab: Troubleshoot Physical Connectivity 3
+- 2.6.15 Lab: Troubleshoot Physical Connectivity 4
 
 ## 3.0 Configuring Interfaces and Switches
 
-- 3.1 Network Interfaces
+### 3.1 Network Interfaces
+
 - 3.1.8 Lab: Select and Install a Network Adapter
 - 3.1.9 Lab: Connect a Media Converter
-- 3.2 Ethernet Switches
+
+### 3.2 Ethernet Switches
+
 - 3.2.7 Lab: Install a Switch in the Rack
 - 3.2.8 Lab: Secure a Switch
 - 3.2.9 Lab: Cisco IOS Basics
-- 3.3 Switch Port Configuration
+
+### 3.3 Switch Port Configuration
+
 - 3.3.6 Lab: Configure Port Aggregation
 - 3.3.7 Lab: Enable Jumbo Frame Support
 - 3.3.8 Lab: Configure PoE
-- 3.4 Switch Troubleshooting
+
+### 3.4 Switch Troubleshooting
+
 - 3.4.8 Lab: Troubleshoot Disabled Ports
 - 3.4.9 Lab: Switching Loop
 
 ## 4.0 Configuring Network Addressing
 
-- 4.1 Internet Protocol Basics
+### 4.1 Internet Protocol Basics
+
 - 4.1.6 Lab: Explore Packets and Frames
 - 4.1.7 Lab: Explore ARP in Wireshark
-- 4.2 IP Version 4 Addressing
+
+### 4.2 IP Version 4 Addressing
+
 - 4.2.9 Lab: Configure IP Addresses
 - 4.2.10 Lab: Configure IP Addresses on Mobile Devices
 - 4.2.11 Lab: Configure IP Addresses on Linux
-- 4.3 IP Version 4 Subnetting
+
+### 4.3 IP Version 4 Subnetting
+
 - 4.3.7 Lab: Configure IP Networks and Subnets
-- 4.4 IP Troubleshooting Tools
+
+### 4.4 IP Troubleshooting Tools
+
 - 4.4.5 Lab: IPv4 Troubleshooting Tools
 - 4.4.6 Lab: IPv4 Troubleshooting tools for Linux
 - 4.4.7 Lab: Use IPv4 Test Tools
-- 4.5 IP Version 6
+
+### 4.5 IP Version 6
+
 - 4.5.9 Lab: Configure an IPv6 Address
-- 4.6 IP Troubleshooting
+
+### 4.6 IP Troubleshooting
+
 - 4.6.4 Lab: Use ping and tracert on Windows
 - 4.6.5 Lab: Use ping and traceroute on Linux
 - 4.6.6 Lab: Assisted Troubleshooting 1
@@ -599,14 +620,21 @@ Complete this lab as follows:
 
 ## 5.0 Configuring Routing and Advanced Switching
 
-- 5.1 Routing Technologies
+### 5.1 Routing Technologies
+
 - 5.1.9 Lab: Install an Enterprise Router
 - 5.1.10 Lab: Cisco Troubleshooting Tools
-- 5.3 Network Address Translation
+
+### 5.3 Network Address Translation
+
 - 5.3.4 Lab: Configure NAT
-- 5.5 Enterprise Network Topologies
+
+### 5.5 Enterprise Network Topologies
+
 - 5.5.4 Lab: Create a Three-Tier Network
-- 5.6 Virtual LANs
+
+### 5.6 Virtual LANs
+
 - 5.6.8 Lab: Configure Switch IP and VLAN - GUI
 - 5.6.9 Lab: Create VLANs - GUI
 - 5.6.10 Lab: Configure Trunking
@@ -615,19 +643,26 @@ Complete this lab as follows:
 
 ## 6.0 Implementing Network Services
 
-- 6.1 Transport and Application Layer Protocols
+### 6.1 Transport and Application Layer Protocols
+
 - 6.1.7 Lab: Explore Three-Way Handshake in Wireshark
 - 6.1.8 Lab: View Open Ports with netstat
-- 6.2 Dynamic Host Configuration Protocol
+
+### 6.2 Dynamic Host Configuration Protocol
+
 - 6.2.5 Lab: Configure a DHCP Server
 - 6.2.6 Lab: Configure DHCP Server Options
 - 6.2.7 Lab: Create DHCP Exclusions
 - 6.2.8 Lab: Create DHCP Client Reservations
 - 6.2.10 Lab: Configure Client Addressing for DHCP
-- 6.3 APIPA and SLAAC
+
+### 6.3 APIPA and SLAAC
+
 - 6.3.4 Lab: Explore APIPA Addressing
 - 6.3.5 Lab: Explore APIPA Addressing in Network Modeler
-- 6.4 DHCP Relay and Troubleshooting
+
+### 6.4 DHCP Relay and Troubleshooting
+
 - 6.4.4 Lab: Configure a DHCP Relay Agent
 - 6.4.5 Lab: Add a DHCP Server on Another Subnet
 - 6.4.6 Lab: Troubleshoot Address Pool Exhaustion
@@ -636,98 +671,138 @@ Complete this lab as follows:
 - 6.4.9 Lab: Troubleshoot IP Configuration 1
 - 6.4.10 Lab: Troubleshoot IP Configuration 2
 - 6.4.11 Lab: Troubleshoot IP Configuration 3
-- 6.5 Domain Name System
+
+### 6.5 Domain Name System
+
 - 6.5.11 Lab: Configure DNS Addresses
 - 6.5.12 Lab: Create Standard DNS Zones
 - 6.5.13 Lab: Create Host Records
 - 6.5.14 Lab: Create CNAME Records
 - 6.5.15 Lab: Troubleshoot DNS Records
 - 6.5.17 Applied Live Lab: Configure DNS Records
-- 6.6 DNS Troubleshooting
+
+### 6.6 DNS Troubleshooting
+
 - 6.6.5 Lab: Explore nslookup
 - 6.6.6 Lab: Use nslookup
 - 6.6.7 Applied Live Lab: Report DNS Configuration
 
 ## 7.0 Explaining Application Services
 
-- 7.1 Application Security and Time Synchronization
+### 7.1 Application Security and Time Synchronization
+
 - 7.1.4 Lab: Configure NTP on Linux
 - 7.1.5 Applied Live Lab: Troubleshoot Time Synchronization Issues
-- 7.2 Web, File, Print, and Database Services
+
+### 7.2 Web, File, Print, and Database Services
+
 - 7.2.8 Live Lab: Verify Secure Web Services
 - 7.2.9 Lab: Scan for Web Services with Nmap
-- 7.3 Email and Voice Services
+
+### 7.3 Email and Voice Services
+
 - 7.3.6 Lab: Connect VoIP 1
 - 7.3.7 Lab: Connect VoIP 2
-- 7.4 Disaster Recovery and High Availability
+
+### 7.4 Disaster Recovery and High Availability
+
 - 7.4.8 Lab: Configure NIC Teaming
 - 7.4.9 Live Lab: Configure First Hop Redundancy
 
 ## 8.0 Supporting Network Management
 
-- 8.1 Organizational Policies and Documentation
+### 8.1 Organizational Policies and Documentation
+
 - 8.1.3 Live Lab: Backup and Restore Network Appliances
 - 8.1.12 Lab: Update Firmware
 - 8.1.13 Live Lab: Update Network Documentation
-- 8.2 Host Discovery and Monitoring
+
+### 8.2 Host Discovery and Monitoring
+
 - 8.2.8 Lab: Scan Using Zenmap
 - 8.2.9 Applied Live Lab: Perform Network Discovery
-- 8.3 Simple Network Management Protocol
+
+### 8.3 Simple Network Management Protocol
+
 - 8.3.6 Applied Live Lab: Configure SNMP
-- 8.4 Event Management
+
+### 8.4 Event Management
+
 - 8.4.6 Lab: Configure Logging in pfSense
 - 8.4.7 Lab: Evaluate Event Logs in pfSense
 - 8.4.8 Lab: Auditing Device Logs on a Cisco Switch
 - 8.4.9 Lab: Configure Logging on Linux
 - 8.4.10 Lab: View Event Logs
 - 8.4.11 Live Lab: Configure Log Collection
-- 8.5 Packet Capture and Analysis
+
+### 8.5 Packet Capture and Analysis
+
 - 8.5.5 Lab: Troubleshoot with Wireshark
 - 8.5.6 Lab: Configure Port Mirroring
-- 8.6 Traffic Monitoring
+
+### 8.6 Traffic Monitoring
+
 - 8.6.7 Lab: Configure QoS
 - 8.6.9 Live Lab: Configure Flow Collection and Analysis
 - 8.6.10 Applied Live Lab: Troubleshoot Network Service Issues
 
 ## 9.0 Explaining Network Security Concepts
 
-- 9.1 Security Concepts
+### 9.1 Security Concepts
+
 - 9.1.7 Lab: Create a Honeypot
-- 9.2 Network Threats and Attacks
+
+### 9.2 Network Threats and Attacks
+
 - 9.2.5 Lab: Analyze a DoS Attack
 - 9.2.6 Lab: Analyze a DDoS Attack
-- 9.3 Spoofing Attacks
+
+### 9.3 Spoofing Attacks
+
 - 9.3.7 Lab: Poison ARP and Analyze with Wireshark
 - 9.3.8 Lab: Spoof MAC Addresses with SMAC
 - 9.3.9 Lab: Perform a DHCP Spoofing On-Path Attack
-- 9.4 Rogue System Attacks
+
+### 9.4 Rogue System Attacks
+
 - 9.4.6 Lab: Discover a Rogue DHCP Server
 - 9.4.7 Lab: Configure DHCP Snooping
 - 9.4.8 Lab: Poison DNS
 - 9.4.9 Lab: Analyze DNS Spoofing
 - 9.4.10 Applied Live Lab: Analyze Network Attacks
-- 9.5 Social Engineering
+
+### 9.5 Social Engineering
+
 - 9.5.3 Lab: Respond to Social Engineering Exploits
 - 9.5.4 Lab: Crack a Password with John the Ripper
 
 ## 10.0 Applying Network Security Features
 
-- 10.1 Authentication
+### 10.1 Authentication
+
 - 10.1.9 Live Lab: Deploy a Digital Certificate
-- 10.2 Authorization and Account Management
+
+### 10.2 Authorization and Account Management
+
 - 10.2.5 Lab: Manage Account Policies
 - 10.2.6 Live Lab: Configure Management Privileges
-- 10.3 Network Hardening
+
+### 10.3 Network Hardening
+
 - 10.3.3 Lab: View Linux Services
 - 10.3.5 Lab: Scan for Unsecure Protocols
 - 10.3.6 Lab: Enable and Disable Linux Services
 - 10.3.7 Lab: Disable Network Service
-- 10.4 Switch Security
+
+### 10.4 Switch Security
+
 - 10.4.2 Lab: Secure Access to a Switch
 - 10.4.3 Lab: Secure Access to a Switch 2
 - 10.4.4 Lab: Disable Switch Ports - GUI
 - 10.4.7 Lab: Harden a Switch
-- 10.5 Network Security Rules
+
+### 10.5 Network Security Rules
+
 - 10.5.6 Lab: Configure Network Security Appliance Access
 - 10.5.7 Lab: Configure a Security Appliance
 - 10.5.8 Lab: Configure a Perimeter Firewall
@@ -742,47 +817,66 @@ Complete this lab as follows:
 - 11.1.5 Lab: Configure a Screened Subnet (DMZ)
 - 11.1.6 Lab: Configure Screened Subnets
 - 11.1.9 Lab: Implement Intrusion Prevention
-- 11.2 Internet of Things
+
+### 11.2 Internet of Things
+
 - 11.2.5 Lab: Scan for IoT Devices
-- 11.3 Physical Security
+
+### 11.3 Physical Security
+
 - 11.3.4 Lab: Implement Physical Security
 
 ## 12.0 Configuring Wireless Networks
 
-- 12.1 Wireless Concepts and Standards
+### 12.1 Wireless Concepts and Standards
+
 - 12.1.9 Lab: Configure Wireless Profiles
-- 12.2 Enterprise Wireless Network Design
+
+### 12.2 Enterprise Wireless Network Design
+
 - 12.2.8 Lab: Design an Indoor Wireless Network
 - 12.2.9 Lab: Design an Outdoor Wireless Network
 - 12.2.10 Lab: Implement an Enterprise Wireless Network
-- 12.3 Wireless Security
+
+### 12.3 Wireless Security
+
 - 12.3.7 Lab: Configure a Captive Portal
 - 12.3.8 Lab: Create a Guest Network for BYOD
 - 12.3.9 Lab: Secure an Enterprise Wireless Network
 - 12.3.10 Lab: Secure a Home Wireless Network
 - 12.3.11 Lab: Enable Wireless Intrusion Prevention
-- 12.4 Wireless Troubleshooting
+
+### 12.4 Wireless Troubleshooting
+
 - 12.4.7 Lab: Explore Wireless Network Problems
 - 12.4.8 Lab: Troubleshoot Wireless Network Problems
 - 12.4.9 Lab: Optimize a Wireless Network
 
 ## 13.0 Comparing Remote Access Methods
 
-- 13.2 Virtual Private Networks
+### 13.2 Virtual Private Networks
+
 - 13.2.8 Lab: Configure a Remote Access VPN
 - 13.2.9 Lab: Configure an iPad VPN Connection
 - 13.2.10 Lab: Configure a RADIUS Solution
-- 13.3 Remote Management
+
+### 13.3 Remote Management
+
 - 13.3.8 Lab: Allow Remote Desktop Connections
 - 13.3.9 Lab: Use PowerShell Remote
 - 13.3.10 Live Lab: Configure a Jump Box
 
 ## 14.0 Summarizing Cloud Concepts
 
-- 14.1 Datacenter and Storage Networks
+### 14.1 Datacenter and Storage Networks
+
 - 14.1.5 Lab: Configure an iSCSI Target
 - 14.1.6 Lab: Configure an iSCSI Initiator
-- 14.2 Cloud Concepts
+
+### 14.2 Cloud Concepts
+
 - 14.2.5 Live Lab: Deploy a Cloud VM
-- 14.3 Cloud Networking
+
+### 14.3 Cloud Networking
+
 - 14.3.7 Live Lab: Configure Cloud Networking

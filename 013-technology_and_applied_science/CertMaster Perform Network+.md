@@ -1,3 +1,7 @@
+---
+date created: Sunday, February 8th 2026, 11:00:12 pm
+date modified: Friday, September 11th 2026, 1:00:57 pm
+---
 - 1.0 Explaining Network Topologies 1.2 1.6 1.1 5.1 Lab-Done Quiz-Done
     - ## 1.0 Introduction
         - The Open Systems Interconnection (OSI) model is used to try to simplify some of this complexity. 
