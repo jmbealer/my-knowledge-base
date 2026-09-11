@@ -1,3 +1,7 @@
+---
+date created: Saturday, January 31st 2026, 1:46:02 am
+date modified: Friday, September 11th 2026, 5:36:25 pm
+---
 - {{802.11 standards}} – Wireless LAN standards (Wi-Fi family)
     - {{802.11a}} – 5 GHz, faster, shorter range
     - {{802.11b}} – 2.4 GHz, slower, longer range
