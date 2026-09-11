@@ -1,3 +1,7 @@
+---
+date created: Saturday, June 27th 2026, 6:49:54 pm
+date modified: Friday, September 11th 2026, 1:02:08 pm
+---
 - Exam Objectives (Domains)
     - 1.0 IT Concepts and Terminology 17%
         - 1.1 Compare and contrast notational systems.

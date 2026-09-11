@@ -1,3 +1,7 @@
+---
+date created: Saturday, June 27th 2026, 6:49:59 pm
+date modified: Friday, September 11th 2026, 1:02:50 pm
+---
 - Which of the following steps of the troubleshooting methodology would most likely include checking through each level of the OSI model after the problem has been identified? >>A)
     - Establish a theory.
     - Implement the solution.
