@@ -4,60 +4,7 @@
 
 ### 1.1 Explain concepts related to the Open Systems Interconnection (OSI) reference model.
 
-Open Systems Interconnection (OSI): Standardized seven-layer framework for
-network communication.
 
-- Key Concepts: <!-- newly added -->
-  - OSI Model - 7 Layers: Application, Presentation, Session, Transport, Network, Data Link, Physical. <!-- newly added -->
-  - Encapsulation: Wrapping data with protocol headers (Down the stack). <!-- newly added -->
-  - Decapsulation: Removing protocol headers (Up the stack). <!-- newly added -->
-  - Mnemonics: "All People Seem To Need Data Processing" (App to Phy) / "Please Do Not Throw Sausage Pizza Away" (Phy to App). <!-- newly added -->
-
-- Protocol Data Unit (PDU): Data block exchanged at specific protocol layers.
-  - Segment: PDU at Transport layer (Layer 4). <!-- newly added -->
-  - Packet: PDU at Network layer (Layer 3). <!-- newly added -->
-  - Frame: PDU at Data Link layer (Layer 2). <!-- newly added -->
-  - Bits: PDU at Physical layer (Layer 1). <!-- newly added -->
-  - Data: PDU at Application, Presentation, Session layers (Layers 5-7). <!-- newly added -->
-
-- Encapsulation: Packaging data with headers for transmission. <!-- newly added -->
-- Decapsulation: Removing headers to extract data payload. <!-- newly added -->
-  - Process: Layer 1 (Bits) -> Layer 2 (Frames) -> Layer 3 (Packets) -> Layer 4 (Segments) -> Layer 7 (Data). <!-- newly added -->
-- Layer 1 - Physical: Transmits raw bits over physical medium.
-  - Functions: Signaling, cabling, connectors, bit rate. <!-- newly added -->
-  - Devices: Hubs, repeaters, network cables, modems. <!-- newly added -->
-  - Troubleshooting: Fix cabling, punch-downs, loopback tests. <!-- newly added -->
-- Layer 2 - Data Link: Node-to-node data transfer and error handling.
-  - Sublayers: <!-- newly added -->
-    - LLC (Logical Link Control): Flow control, error checking, protocols. <!-- newly added -->
-    - MAC (Media Access Control): Hardware addressing, media access. <!-- newly added -->
-  - Addressing: MAC Addresses (Physical, 48-bit hex). <!-- newly added -->
-  - Devices: Switches, Bridges, NICs. <!-- newly added -->
-  - Protocols: Ethernet, PPP, HDLC, Frame Relay. <!-- newly added -->
-- Layer 3 - Network: Routing data packets between different networks.
-  - Functions: Logical addressing (IP), Path selection (Routing), Packet forwarding. <!-- newly added -->
-  - Devices: Routers, Layer 3 Switches. <!-- newly added -->
-  - Protocols: IP (v4/v6), ICMP, OSPF, BGP, RIP. <!-- newly added -->
-  - Switching Methods: Packet Switching, Circuit Switching. <!-- newly added -->
-  - Connection Services: Flow control, Packet reordering. <!-- newly added -->
-- Layer 4 - Transport: Reliable end-to-end data delivery and flow control.
-  - Protocols: TCP (Reliable, Connection-oriented), UDP (Unreliable, Connectionless). <!-- newly added -->
-  - Functions: Segmentation, Flow Control, Error Correction, Multiplexing. <!-- newly added -->
-  - Mechanisms: Three-way handshake (SYN, SYN-ACK, ACK), Windowing, Buffering. <!-- newly added -->
-  - Devices: Load Balancers, Firewalls (can operate here), WAN Accelerators. <!-- newly added -->
-- Layer 5 - Session: Managing communication sessions between applications.
-  - Functions: Connection establishment, maintenance, and teardown. <!-- newly added -->
-  - Concepts: Dialog control (Simplex, Half-duplex, Full-duplex). <!-- newly added -->
-  - Protocols: NetBIOS, RPC, H.323, RTP. <!-- newly added -->
-- Layer 6 - Presentation: Data translation, encryption, and compression
-  formatting.
-  - Functions: Data formatting, Encryption/Decryption, Compression/Decompression. <!-- newly added -->
-  - Standards: ASCII, Unicode, JPEG, MPEG, TLS, SSL. <!-- newly added -->
-  - Concepts: Character encoding, Syntax negotiation. <!-- newly added -->
-- Layer 7 - Application: Interface for end-user network processes.
-  - Services: File transfers, Email, Web browsing, Network Management, Remote Access. <!-- newly added -->
-  - Protocols: HTTP, FTP, SMTP, DNS, SNMP, Telnet, SSH, POP3, IMAP. <!-- newly added -->
-  - Functions: Service advertisement, Application services, API access. <!-- newly added -->
 
 ### 1.2 Compare and contrast networking appliances, applications, and functions.
 
