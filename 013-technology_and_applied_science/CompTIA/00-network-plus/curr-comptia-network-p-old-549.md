@@ -1,110 +1,22 @@
 - 1.0 Networking Concepts 23%
   - 1.3 Summarize cloud concepts and connectivity options.
-    - Network functions virtualization (NFV): Virtualizing network services instead of hardware.
-    - Virtual private cloud (VPC): Isolated private network within a public cloud.
-      - VPC (Virtual Private Cloud): Isolated private network within a public cloud.
-    - Network security groups: Virtual firewall rules for cloud resources.
-    - network security lists
-    - Cloud gateways
-      - Internet gateway: Connects VPC instances to the internet.
-      - Network address translation NAT gateway: Enables private instances to access internet.
-    - Direct Connect: Dedicated physical connection to cloud provider.
-    - Deployment models
-      - Public cloud: Cloud resources shared by general public.
-      - Private cloud: Cloud infrastructure dedicated to single organization.
-      - Hybrid cloud: Environment combining public and private clouds.
-    - Service models
-      - Software as a service (SaaS): Software delivered over internet via subscription.
-      - Infrastructure as a service (IaaS): Virtualized computing resources over the internet.
-      - Platform as a service (PaaS): Platform for developing and deploying applications.
-      - IaaS (Infrastructure as a Service): Virtualized computing resources over the internet.
-      - NFV (Network Functions Virtualization): Virtualizing network services instead of hardware.
-      - PaaS (Platform as a Service): Platform for developing and deploying applications.
-      - SaaS (Software as a Service): Software delivered over internet via subscription.
-    - Scalability: Ability to handle increasing workload growth.
-    - Elasticity: Automatically scaling resources up and down.
-    - Multitenancy: Single instance serving multiple distinct customers.
   - 1.4 Explain common networking ports, protocols, services, and traffic types.
     - Protocols and Ports
-      - File Transfer Protocol (FTP): Unencrypted file transfer using ports 20/21.
-        - FTP (File Transfer Protocol): Unencrypted file transfer using ports 20/21.
-      - Secure File Transfer Protocol (SFTP): Secure file transfer tunneling over SSH.
-        - 22
-        - SFTP (Secure File Transfer Protocol): Secure file transfer tunneling over SSH.
-      - Secure Shell (SSH): Encrypted remote command-line access and administration.
-        - 22
-        - SSH (Secure Shell): Encrypted remote command-line access.
-      - Telnet: Unencrypted, insecure remote command-line communication.
-        - 23
-      - Simple Mail Transfer Protocol (SMTP): Protocol used for sending email messages.
-        - 25
-        - SMTP (Simple Mail Transfer Protocol): Protocol used for sending email messages.
-      - Domain Name System (DNS): Resolves domain names to IP addresses.
-        - 53
-        - DNS (Domain Name System): Resolves domain names to IP addresses.
-      - Dynamic Host Configuration Protocol (DHCP): Automates IP address assignment to network clients.
-        - 67/68
-        - DHCP (Dynamic Host Configuration Protocol): Automates IP address assignment to network clients.
-      - Trivial File Transfer Protocol (TFTP): Simple, connectionless file transfer without authentication.
-        - 69
-        - TFTP (Trivial File Transfer Protocol): Simple, connectionless file transfer without authentication.
-      - Hypertext Transfer Protocol (HTTP): Transmits web pages and data unencrypted.
-        - 80
-          - HTTPS (Hypertext Transfer Protocol Secure): Secure, encrypted web browsing over SSL/TLS.
-      - Network Time Protocol (NTP): Synchronizes time clocks across network devices.
-        - 123
-        - NTP (Network Time Protocol): Synchronizes clocks on network devices.
-      - Simple Network Management Protocol (SNMP): Monitors and manages network device statistics.
-        - 161/162
-        - SNMP (Simple Network Management Protocol): Protocol monitoring and managing network devices.
-      - Lightweight Directory Access Protocol (LDAP): Accesses/maintains distributed directory info services.
-        - 389
-        - LDAP (Lightweight Directory Access Protocol): Protocol for querying directory services.
-      - Hypertext Transfer Protocol Secure (HTTPS): Secure, encrypted web browsing over SSL/TLS.
-        - 433
-        - HTTP (Hypertext Transfer Protocol): Transmits web pages and data unencrypted.
-      - Server Message Block (SMB): Network file, printer, and serial port sharing.
-        - 445
-          - SMB (Server Message Block): Network file, printer, and serial port sharing.
-      - Syslog: Standard protocol for sending system log messages.
-        - 514
-      - Simple Mail Transfer Protocol Secure (SMTPS): Secure email submission using encryption.
-        - 587
-      - Lightweight Directory Access Protocol over SSL (LDAPS): Secure directory service access over SSL/TLS.
-        - 636
-      - Structured Query Language (SQL) Server 1433
-      - Remote Desktop Protocol (RDP) 3389
-      - Session Initiation Protocol (SIP) 5060/5061
+
     - Internet Protocol (IP) types
-      - IP (Internet Protocol): Principal communications protocol in internet protocol suite.
-      - ICMP: Reports network errors and diagnostics (e.g., ping).
-        - ICMP (Internet Control Message Protocol): Reports network errors and diagnostics.
-      - TCP: Reliable, connection-oriented, guaranteed data delivery.
-        - TCP (Transmission Control Protocol): Reliable, connection-oriented, guaranteed data delivery.
-      - UDP: Fast, connectionless, best-effort data transmission.
-        - UDP (User Datagram Protocol): Fast, connectionless, best-effort data transmission.
-      - GRE: Tunneling protocol encapsulating arbitrary network protocols.
-        - GRE (Generic Routing Encapsulation): Tunneling protocol encapsulating arbitrary network protocols.
-      - Internet Protocol Security IPSec: Suite ensuring IP packet confidentiality and integrity.
-        - IPSec (Internet Protocol Security): Suite ensuring IP packet confidentiality and integrity.
-        - Authentication Header (AH): Verifies sender identity and data integrity.
-          - AH (Authentication Header): Verifies sender identity and data integrity.
-        - Encapsulating Security Payload (ESP): Provides encryption, authentication, and integrity for data.
-          - ESP (Encapsulating Security Payload): Provides encryption, authentication, and integrity for data.
-        - Internet Key Exchange (IKE): Negotiates security keys and associations automatically.
-          - IKE (Internet Key Exchange): Negotiates security keys and associations automatically.
       - Traffic types
-        - Unicast: One-to-one communication between single sender and receiver.
-        - Multicast: One-to-many communication to subscribed group members.
-        - Anycast
-        - Broadcast: One-to-all communication to every node on segment.
     - -- Integrated Acronyms --
-    - ACL (Access Control List): Rules determining access rights to network resources.
-    - API (Application Programming Interface): Code allowing software applications to communicate.
-    - ARP (Address Resolution Protocol): Resolves IP addresses to MAC hardware addresses.
+    - ACL (Access Control List): Rules determining access rights to network
+      resources.
+    - API (Application Programming Interface): Code allowing software
+      applications to communicate.
+    - ARP (Address Resolution Protocol): Resolves IP addresses to MAC hardware
+      addresses.
+
   - 1.5 Compare and contrast transmission media and transceivers.
     - Wireless
-      - 802.11 standards: Wireless networking standards utilizing radio transmission.
+      - 802.11 standards: Wireless networking standards utilizing radio
+        transmission.
       - Cellular: Wireless data transmission via mobile phone networks.
       - Satellite: Internet access via orbiting relay stations.
     - Wired
@@ -122,10 +34,14 @@
         - Ethernet
         - Fibre Channel (FC)
       - Form factors
-        - Small form-factor pluggable (SFP): Compact optical transceiver module supporting 1Gbps.
-          - SFP (Small Form-factor Pluggable): Compact optical transceiver module.
-        - Quad small form-factor pluggable (QSFP): High-speed fiber transceiver supporting 4 channels.
-          - QSFP (Quad Small Form-factor Pluggable): High-speed fiber transceiver supporting 4 channels.
+        - Small form-factor pluggable (SFP): Compact optical transceiver module
+          supporting 1Gbps.
+          - SFP (Small Form-factor Pluggable): Compact optical transceiver
+            module.
+        - Quad small form-factor pluggable (QSFP): High-speed fiber transceiver
+          supporting 4 channels.
+          - QSFP (Quad Small Form-factor Pluggable): High-speed fiber
+            transceiver supporting 4 channels.
     - Connector types
       - Subscriber connector (SC): Push-pull square fiber optic connector.
         - SC (Subscriber Connector): Push-pull square fiber optic connector.
@@ -134,13 +50,15 @@
       - Straight tip (ST): Bayonet-style twist-and-lock fiber connector.
         - ST (Straight Tip): Bayonet-style twist-and-lock fiber connector.
       - Multi-fiber push on (MPO): Fiber connector terminating multiple strands.
-        - MPO (Multifiber Push On): Fiber connector terminating multiple strands.
+        - MPO (Multifiber Push On): Fiber connector terminating multiple
+          strands.
       - RJ11:
         - RJ (Registered Jack): Standard connector interface (e.g., RJ45).
       - RJ45: Standard connector for twisted pair Ethernet.
       - F-type connector: Screw-on connector for coaxial cable.
       - Bayonet Neill–Concelman (BNC): Twist-lock connector for coaxial cables.
-        - BNC (Bayonet Neill–Concelman): Twist-lock connector for coaxial cables.
+        - BNC (Bayonet Neill–Concelman): Twist-lock connector for coaxial
+          cables.
     - -- Integrated Acronyms --
     - UPC/APC (Ultra/Angled Physical Contact): Fiber connector polish types.
   - 1.6 Compare and contrast network topologies, architectures, and types.
@@ -149,7 +67,8 @@
     - Star/hub and spoke: Nodes connecting to central device.
     - Spine and leaf: Datacenter topology reducing latency between servers.
     - Point to point: Direct connection between two nodes.
-    - Three-tier hierarchical model: Design separating Core, Distribution, and Access.
+    - Three-tier hierarchical model: Design separating Core, Distribution, and
+      Access.
       - Core layer: High-speed backbone of network hierarchy.
       - Distribution layer: Layer connecting access switches to core.
       - Access layer: Network hierarchy tier connecting end-user devices.
@@ -162,20 +81,27 @@
     - WAN (Wide Area Network): Network spanning large geographic distances.
     - PAN (Personal Area Network): Very short range network (Bluetooth).
     - MAN (Metropolitan Area Network): Network spanning a city or campus.
-    - MDF (Main Distribution Frame): Central point for network cabling termination.
-    - IDF (Intermediate Distribution Frame): Cable rack connecting end devices to MDF.
+    - MDF (Main Distribution Frame): Central point for network cabling
+      termination.
+    - IDF (Intermediate Distribution Frame): Cable rack connecting end devices
+      to MDF.
     -
   - 1.7 Given a scenario, use appropriate IPv4 network addressing.
     - Public vs. Private
       - APIPA: Self-assigned fallback IP when DHCP fails.
-        - APIPA (Automatic Private Internet Protocol Addressing): Self-assigned fallback IP when DHCP fails.
+        - APIPA (Automatic Private Internet Protocol Addressing): Self-assigned
+          fallback IP when DHCP fails.
       - RFC1918: Standard defining private, non-routable IP ranges.
       - Loopback: IP directing traffic to the local host.
     - Subnetting
-      - Variable Length Subnet Mask (VLSM): Subnetting using different mask lengths efficiently.
-        - VLSM (Variable Length Subnet Mask): Subnetting using different mask lengths efficiently.
-      - Classless Inter-domain Routing (CIDR): Flexible IP addressing using prefix notation.
-        - CIDR (Classless Inter-domain Routing): Flexible IP addressing using prefix notation.
+      - Variable Length Subnet Mask (VLSM): Subnetting using different mask
+        lengths efficiently.
+        - VLSM (Variable Length Subnet Mask): Subnetting using different mask
+          lengths efficiently.
+      - Classless Inter-domain Routing (CIDR): Flexible IP addressing using
+        prefix notation.
+        - CIDR (Classless Inter-domain Routing): Flexible IP addressing using
+          prefix notation.
     - IPv4 address classes
       - Class A: Large network block (1.0.0.0 to 126.x.x.x).
       - Class B: Medium network block (128.0.0.0 to 191.x.x.x).
@@ -183,33 +109,46 @@
       - Class D: Address range reserved for multicast traffic.
       - Class E:
   - 1.8 Summarize evolving use cases for modern network environments.
-    - Software-defined network (SDN) and Software-defined Wide Area Network (SD-WAN)
-      - Software-defined network (SDN): Centralized software control of network hardware.
+    - Software-defined network (SDN) and Software-defined Wide Area Network
+      (SD-WAN)
+      - Software-defined network (SDN): Centralized software control of network
+        hardware.
       - SD-WAN: Software-based management of WAN connections.
-      - SDN (Software-defined Network): Centralized software control of network hardware.
-      - SD-WAN (Software-defined Wide Area Network): Software-based management of WAN connections.
+      - SDN (Software-defined Network): Centralized software control of network
+        hardware.
+      - SD-WAN (Software-defined Wide Area Network): Software-based management
+        of WAN connections.
       - Applications aware
-      - Zero-touch provisioning: Automated device setup without manual intervention.
+      - Zero-touch provisioning: Automated device setup without manual
+        intervention.
       - Transport agnostic
       - Central policy management
     - VXLAN: Tunneling protocol extending VLANs over Layer 3.
-      - VXLAN (Virtual Extensible LAN): Tunneling protocol extending VLANs over Layer 3.
+      - VXLAN (Virtual Extensible LAN): Tunneling protocol extending VLANs over
+        Layer 3.
       - Data center interconnect (DCI)
       - Layer 2 encapsualtion
-    - Zero trust architecture (ZTA): Security model verifying every access request.
-      - ZTA (Zero Trust Architecture): Security model verifying every access request.
+    - Zero trust architecture (ZTA): Security model verifying every access
+      request.
+      - ZTA (Zero Trust Architecture): Security model verifying every access
+        request.
       - Policy-based authentication
       - Authorization
       - Least privilege access
     - Secure Access Secure Edge (SASE)/Security Security Edge (SSE)
-      - Secure Access Secure Edge (SASE): Converging WAN and security into cloud service.
-      - SASE (Secure Access Service Edge): Converging WAN and security into cloud service.
-    - Infrastructure as code (IaC): Managing infrastructure via definition files.
-      - IaC (Infrastructure as Code): Managing infrastructure via definition files.
+      - Secure Access Secure Edge (SASE): Converging WAN and security into cloud
+        service.
+      - SASE (Secure Access Service Edge): Converging WAN and security into
+        cloud service.
+    - Infrastructure as code (IaC): Managing infrastructure via definition
+      files.
+      - IaC (Infrastructure as Code): Managing infrastructure via definition
+        files.
       - Automation: Scripting tasks to reduce manual intervention.
         - Playbooks/templates/reusable tasks
         - Upgrades
-        - Configuration drift: Systems deviating from baseline settings over time.
+        - Configuration drift: Systems deviating from baseline settings over
+          time.
           - configuration drift/compliance
         - Dynamic inventories
       - Source control
@@ -228,47 +167,61 @@
     - Static routing: Manually configured routing entries by an administrator.
     - Dynamic routing: Routers automatically exchanging path information.
       - BGP: Protocol routing between internet autonomous systems.
-        - BGP (Border Gateway Protocol): Protocol routing between internet autonomous systems.
+        - BGP (Border Gateway Protocol): Protocol routing between internet
+          autonomous systems.
       - EIGRP: Cisco routing protocol using bandwidth and delay.
-        - EIGRP (Enhanced Interior Gateway Routing Protocol): Cisco routing protocol using bandwidth and delay.
+        - EIGRP (Enhanced Interior Gateway Routing Protocol): Cisco routing
+          protocol using bandwidth and delay.
       - OSPF: Link-state routing protocol using Dijkstra's algorithm.
-        - OSPF (Open Shortest Path First): Link-state routing protocol using Dijkstra's algorithm.
+        - OSPF (Open Shortest Path First): Link-state routing protocol using
+          Dijkstra's algorithm.
     - Route Selection
-      - Administrative distance: Metric rating the trustworthiness of routing sources.
+      - Administrative distance: Metric rating the trustworthiness of routing
+        sources.
       - Prefix length
       - Metric
     - Address Translation
       - NAT: Modifying IP addresses in packet headers.
-        - NAT (Network Address Translation): Modifying IP addresses in packet headers.
+        - NAT (Network Address Translation): Modifying IP addresses in packet
+          headers.
       - PAT: Sharing one public IP via multiple ports.
-        - PAT (Port Address Translation): Sharing one public IP via multiple ports.
+        - PAT (Port Address Translation): Sharing one public IP via multiple
+          ports.
     - FHRP: Provides failover for default gateways.
-      - FHRP (First Hop Redundancy Protocol): Provides failover for default gateways.
+      - FHRP (First Hop Redundancy Protocol): Provides failover for default
+        gateways.
     - Virtual IP (VIP): Shared IP address for cluster failover.
       - VIP (Virtual IP): Shared IP address for cluster failover.
     - Subinterfaces
     - -- Integrated Acronyms --
-      - RIP (Routing Information Protocol): Distance-vector routing protocol using hop count.
+      - RIP (Routing Information Protocol): Distance-vector routing protocol
+        using hop count.
   - 2.2 Given a scenario, configure switching technologies and features.
     - VLAN: Logical network segment on physical switch.
-      - VLAN (Virtual Local Area Network): Logical network segment on physical switch.
+      - VLAN (Virtual Local Area Network): Logical network segment on physical
+        switch.
       - VLAN database:
       - SVI: Logical layer 3 interface on switch.
         - SVI (Switch Virtual Interface): Logical layer 3 interface on switch.
     - Interface Configuration
       - Native VLAN: VLAN for untagged traffic on trunk ports.
       - Voice VLAN
-      - 802.1Q tagging: Trunking protocol tagging frames for VLAN identification.
+      - 802.1Q tagging: Trunking protocol tagging frames for VLAN
+        identification.
       - Link aggregation: Combining ports to increase bandwidth.
-        - LACP (Link Aggregation Control Protocol): Protocol for bundling ports into single channel.
+        - LACP (Link Aggregation Control Protocol): Protocol for bundling ports
+          into single channel.
       - Speed
       - Duplex
     - Spanning tree: Protocol preventing layer 2 loops.
       - STP (Spanning Tree Protocol): Protocol preventing layer 2 loops.
-      - RSTP (Rapid Spanning Tree Protocol): Faster convergence version of Spanning Tree Protocol.
-    - MTU (Maximum Transmission Unit): Largest data packet size supported by interface.
+      - RSTP (Rapid Spanning Tree Protocol): Faster convergence version of
+        Spanning Tree Protocol.
+    - MTU (Maximum Transmission Unit): Largest data packet size supported by
+      interface.
       - Jumbo frames: Ethernet frame larger than standard 1500 bytes.
-  - 2.3 Given a scenario, select and configure wireless devices and technologies.
+  - 2.3 Given a scenario, select and configure wireless devices and
+    technologies.
     - Channels
       - Channel width: Frequency range used for data transmission.
       - Non-overlapping channels
@@ -282,9 +235,11 @@
     - SSID: Name identifying a wireless network.
       - SSID (Service Set Identifier): Name identifying a wireless network.
       - BSSID: MAC address of a wireless access point.
-        - BSSID (Basic Service Set Identifier): MAC address of a wireless access point.
+        - BSSID (Basic Service Set Identifier): MAC address of a wireless access
+          point.
       - ESSID: Network name across multiple access points.
-        - ESSID (Extended Service Set Identifier): Network name across multiple access points.
+        - ESSID (Extended Service Set Identifier): Network name across multiple
+          access points.
     - Network types
       - Mesh networks: Wireless nodes acting as repeaters.
       - Ad hoc
@@ -294,7 +249,8 @@
       - WPA2: Standard Wi-Fi security using AES encryption.
       - WPA3: Latest Wi-Fi security with improved encryption.
       - WPA (Wi-Fi Protected Access): Security standard for wireless networks.
-      - WPS (Wi-Fi Protected Setup): Insecure simplified wireless connection method.
+      - WPS (Wi-Fi Protected Setup): Insecure simplified wireless connection
+        method.
     - Guest Networks
       - Captive portals: Webpage requiring interaction before network access.
     - Authentication
@@ -303,16 +259,19 @@
       - PSK (Pre-shared Key): Password shared by all users for access.
     - Antennas
       - Omnidirectional vs. directional
-      - Omnidirectional antenna: Antenna radiating signal in all directions equally.
+      - Omnidirectional antenna: Antenna radiating signal in all directions
+        equally.
     - autonomous vs. Lightweight access point
     -
   - 2.4 Explain important factors of physical installations.
     - Important Installation Implications
       - Locations
         - IDF: Cable rack connecting end devices to MDF.
-          - IDF (Intermediate Distribution Frame): Cable rack connecting end devices to MDF.
+          - IDF (Intermediate Distribution Frame): Cable rack connecting end
+            devices to MDF.
         - MDF: Central point for network cabling termination.
-          - MDF (Main Distribution Frame): Central point for network cabling termination.
+          - MDF (Main Distribution Frame): Central point for network cabling
+            termination.
       - Rack size: Standardized width and height units (U).
       - Port-side exhaust/intake
       - Cabling
@@ -321,9 +280,11 @@
       - Lockable
       - Power
         - UPS: Battery backup for power outages.
-          - UPS (Uninterruptible Power Supply): Battery backup for power outages.
+          - UPS (Uninterruptible Power Supply): Battery backup for power
+            outages.
         - PDU: Device distributing electric power to rack equipment.
-          - PDU (Power Distribution Unit): Device distributing electric power to rack equipment.
+          - PDU (Power Distribution Unit): Device distributing electric power to
+            rack equipment.
         - Power load
         - Voltage
       - Environment Factors
@@ -334,19 +295,25 @@
   - 3.1 Explain the purpose of organizational processes and procedures.
     - -- Glossary --
     - Asset inventory: Detailed list of hardware, software, and licenses.
-    - IP address management (IPAM): Software tracking IP address allocation network-wide.
-    - Service-level agreement (SLA): Contract defining expected service performance standards.
+    - IP address management (IPAM): Software tracking IP address allocation
+      network-wide.
+    - Service-level agreement (SLA): Contract defining expected service
+      performance standards.
     - Wireless heat map: Visualizing wireless signal strength and coverage.
     - End-of-life (EOL): Vendor stops selling or marketing a product.
-    - End-of-support (EOS): Vendor stops providing updates or technical assistance.
+    - End-of-support (EOS): Vendor stops providing updates or technical
+      assistance.
     - Decommissioning: Removing assets from service and secure disposal.
     - Change management: Formal process for approving system modifications.
     - -- Integrated Acronyms --
     - AUP (Acceptable Use Policy): Policy defining acceptable use of resources.
     - EOL (End-of-life): Vendor stops selling or marketing a product.
-    - EOS (End-of-support): Vendor stops providing updates or technical assistance.
-    - IPAM (Internet Protocol Address Management): Software tracking IP address allocation network-wide.
-    - SLA (Service-level Agreement): Contract defining expected service performance standards.
+    - EOS (End-of-support): Vendor stops providing updates or technical
+      assistance.
+    - IPAM (Internet Protocol Address Management): Software tracking IP address
+      allocation network-wide.
+    - SLA (Service-level Agreement): Contract defining expected service
+      performance standards.
   - 3.2 Given a scenario, use network monitoring technologies.
     - -- Glossary --
     - SNMP: Protocol monitoring and managing network devices.
@@ -359,8 +326,10 @@
     - Network discovery: Identifying devices present on a network.
     - -- Integrated Acronyms --
     - MIB (Management Information Base): Database of variables managed by SNMP.
-    - SIEM (Security Information and Event Management): Real-time analysis of security logs/alerts.
-    - SNMP (Simple Network Management Protocol): Protocol monitoring and managing network devices.
+    - SIEM (Security Information and Event Management): Real-time analysis of
+      security logs/alerts.
+    - SNMP (Simple Network Management Protocol): Protocol monitoring and
+      managing network devices.
   - 3.3 Explain disaster recovery (DR) concepts.
     - -- Glossary --
     - RPO: Max data loss tolerable after disaster.
@@ -393,16 +362,20 @@
     - -- Integrated Acronyms --
     - A (Address): DNS record mapping hostname to IPv4 address.
     - CNAME (Canonical Name): Alias mapping one hostname to another.
-    - DHCP (Dynamic Host Configuration Protocol): Automates IP address assignment to network clients.
+    - DHCP (Dynamic Host Configuration Protocol): Automates IP address
+      assignment to network clients.
     - DNS (Domain Name System): Resolves domain names to IP addresses.
-    - DNSSEC (Domain Name System Security Extensions): Cryptographic authentication for DNS records.
+    - DNSSEC (Domain Name System Security Extensions): Cryptographic
+      authentication for DNS records.
     - DoH (DNS over HTTPS): Encrypting DNS queries via HTTPS protocol.
     - DoT (DNS over TLS): Encrypting DNS queries via TLS protocol.
     - MX (Mail Exchange): Directs email to domain's mail server.
     - NS (Name Server): Designates authoritative name servers for domain.
     - PTR (Pointer): Maps IP address to hostname (reverse DNS).
-    - SLAAC (Stateless Address Autoconfiguration): IPv6 hosts generating own addresses automatically.
-    - SOA (Start of Authority): DNS record identifying zone's authoritative source.
+    - SLAAC (Stateless Address Autoconfiguration): IPv6 hosts generating own
+      addresses automatically.
+    - SOA (Start of Authority): DNS record identifying zone's authoritative
+      source.
     - TXT (Text): DNS record holding arbitrary text information.
   - 3.5 Compare and contrast network access and management methods.
     - -- Glossary --
@@ -411,7 +384,8 @@
     - Split tunnel: Routing only specific traffic through VPN.
     - Full tunnel: Routing all traffic through VPN gateway.
     - Jump box/host: Hardened intermediary for accessing sensitive zones.
-    - Out-of-band management: Admin traffic using dedicated, separate network path.
+    - Out-of-band management: Admin traffic using dedicated, separate network
+      path.
     - -- Integrated Acronyms --
     - RDP (Remote Desktop Protocol): GUI remote access protocol for Windows.
     - SSH (Secure Shell): Encrypted remote command-line access.
@@ -434,14 +408,21 @@
     - CIA triad: Security model: Confidentiality, Integrity, Availability.
     - -- Integrated Acronyms --
     - CIA (Confidentiality, Integrity, and Availability): Security model.
-    - IAM (Identity and Access Management): Managing user identities and resource access.
-    - MFA (Multifactor Authentication): Authentication requiring two or more credential types.
-    - PKI (Public Key Infrastructure): Framework managing digital certificates and keys.
-    - RADIUS (Remote Authentication Dial-in User Service): Server handling authentication for network access.
-    - RBAC (Role-based Access Control): Access rights based on user job function.
-    - SAML (Security Assertion Markup Language): XML format exchanging authentication data.
+    - IAM (Identity and Access Management): Managing user identities and
+      resource access.
+    - MFA (Multifactor Authentication): Authentication requiring two or more
+      credential types.
+    - PKI (Public Key Infrastructure): Framework managing digital certificates
+      and keys.
+    - RADIUS (Remote Authentication Dial-in User Service): Server handling
+      authentication for network access.
+    - RBAC (Role-based Access Control): Access rights based on user job
+      function.
+    - SAML (Security Assertion Markup Language): XML format exchanging
+      authentication data.
     - SSO (Single Sign-on): Logging in once to access multiple systems.
-    - TACACS+ (Terminal Access Controller Access Control System Plus): AAA protocol.
+    - TACACS+ (Terminal Access Controller Access Control System Plus): AAA
+      protocol.
   - 4.2 Summarize various types of attacks and their impact to the network.
     - -- Glossary --
     - DoS: Attack preventing legitimate access to resources.
@@ -454,11 +435,14 @@
     - Phishing: Fraudulent emails tricking users into revealing info.
     - Malware: Malicious software harming systems or data.
     - -- Integrated Acronyms --
-    - DDoS (Distributed Denial-of-service): DoS attack from multiple sources simultaneously.
+    - DDoS (Distributed Denial-of-service): DoS attack from multiple sources
+      simultaneously.
     - DoS (Denial-of-service): Attack preventing legitimate access to resources.
-    - ARP (Address Resolution Protocol): Protocol often targeted for poisoning attacks.
+    - ARP (Address Resolution Protocol): Protocol often targeted for poisoning
+      attacks.
     -
-  - 4.3 Given a scenario, apply network security features, defense techniques, and solutions.
+  - 4.3 Given a scenario, apply network security features, defense techniques,
+    and solutions.
     - -- Glossary --
     - Device hardening: Securing a system by reducing attack surface.
     - NAC: Controlling device admission to the network.
@@ -467,7 +451,8 @@
     - ACL: Rules determining access rights to network resources.
     - Screened subnet: Semi-public zone separating internet and LAN.
     - -- Integrated Acronyms --
-    - ACL (Access Control List): Rules determining access rights to network resources.
+    - ACL (Access Control List): Rules determining access rights to network
+      resources.
     - NAC (Network Access Control): Controlling device admission to the network.
     - UTM (Unified Threat Management): All-in-one security appliance.
     -
@@ -481,7 +466,8 @@
     - Implement the solution: Execute the fix or escalate if needed.
     - Verify functionality: Confirm system works and prevent recurrence.
     - Document findings: Record actions, outcomes, and lessons learned.
-  - 5.2 Given a scenario, troubleshoot common cabling and physical interface issues.
+  - 5.2 Given a scenario, troubleshoot common cabling and physical interface
+    issues.
     - -- Glossary --
     - Crosstalk: Signal bleeding between adjacent wires.
     - Interference: External signals disrupting network transmission (EMI/RFI).
@@ -503,9 +489,11 @@
     - Latency: Time delay for data to reach destination.
     - Jitter: Variation in packet arrival time.
     - Channel overlap: Wireless frequencies interfering with each other.
-  - 5.5 Given a scenario, use the appropriate tool or protocol to solve networking issues.
+  - 5.5 Given a scenario, use the appropriate tool or protocol to solve
+    networking issues.
     - -- Glossary --
-    - Protocol analyzer: Tool decoding and displaying network traffic (Wireshark).
+    - Protocol analyzer: Tool decoding and displaying network traffic
+      (Wireshark).
     - ping: Tool checking network reachability via ICMP.
     - traceroute: Tool showing path packets take to host.
     - nslookup: Tool for querying DNS records.
