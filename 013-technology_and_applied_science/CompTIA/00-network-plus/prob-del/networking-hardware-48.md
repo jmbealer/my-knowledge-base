@@ -1,3 +1,7 @@
+---
+date created: Tuesday, June 9th 2026, 9:53:08 am
+date modified: Sunday, September 20th 2026, 11:02:58 pm
+---
 - Devices that mediate data transmission in a computer network
 - ^^^**Networking hardware**^^^^^^, also known as^^^ ^^^**network equipment**^^^ ^^^or^^^ ^^^**computer networking devices**^^^^^^, are electronic devices that are required for communication and interaction between devices on a^^^ [computer network](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Computer_network)^^^.^^^
 - ^^^ Specifically, they mediate^^^ [data transmission](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Data_transmission) ^^^in a computer network.^^^^[[1]](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Networking_hardware#cite_note-IEEE_802.3-2012_Clause_9.1-1)^ 

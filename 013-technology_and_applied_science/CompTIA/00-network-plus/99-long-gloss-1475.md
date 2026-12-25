@@ -1,3 +1,7 @@
+---
+date created: Tuesday, June 9th 2026, 7:57:30 pm
+date modified: Sunday, September 20th 2026, 10:44:28 pm
+---
 # Glossary
 
 ## 8

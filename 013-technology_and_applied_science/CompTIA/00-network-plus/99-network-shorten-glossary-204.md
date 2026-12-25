@@ -1,6 +1,6 @@
 ---
 date created: Saturday, January 31st 2026, 1:46:02 am
-date modified: Monday, June 15th 2026, 7:54:57 pm
+date modified: Sunday, September 20th 2026, 10:44:33 pm
 ---
 - Shorten Glossary
 - {{802.11 standards}} – Wireless LAN standards (Wi-Fi family)

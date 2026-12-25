@@ -1,3 +1,7 @@
+---
+date created: Saturday, June 6th 2026, 12:21:29 pm
+date modified: Sunday, September 20th 2026, 10:44:23 pm
+---
 i want your help improving my notes for Network+ N10-009 V9
 
 i want copy original directory (013-technology_and_applied_science/CompTIA/networkP) to 999-assets/ai

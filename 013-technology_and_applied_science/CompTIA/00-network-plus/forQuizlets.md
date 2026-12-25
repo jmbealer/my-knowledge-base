@@ -1,7 +1,7 @@
 ---
 author: Justin Bealer
-date created: "{{date}}"
-date modified:
+date created: Saturday, September 12th 2026, 12:37:10 pm
+date modified: Sunday, September 20th 2026, 10:44:46 pm
 description:
 tags:
   unsorted

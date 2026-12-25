@@ -1,6 +1,6 @@
 ---
 date created: Monday, June 8th 2026, 5:03:36 pm
-date modified: Monday, June 8th 2026, 6:28:57 pm
+date modified: Sunday, September 20th 2026, 10:44:32 pm
 ---
 # CompTIA Network+ Proposed Hardware and Software List
 
